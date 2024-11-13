@@ -4,8 +4,6 @@ Welcome to the eslint-config-agoda wiki!
 
 You can use our GitHub workflow to publish a prerelease to NPM from your branch.
 
-![instruction](https://github.com/user-attachments/assets/5dc4a90b-2bbe-46e1-9f5d-c9951a2efe62)
-
 1. Go to [Actions](https://github.com/agoda-com/eslint-config-agoda/actions) tab of this project
 
 2. Select the workflow [Publish to NPM registry (Prerelease)](https://github.com/agoda-com/eslint-config-agoda/actions/workflows/manual-publish.yml)
@@ -16,7 +14,11 @@ You can use our GitHub workflow to publish a prerelease to NPM from your branch.
 
 5. Select your branch
 
+![instruction](https://github.com/user-attachments/assets/5dc4a90b-2bbe-46e1-9f5d-c9951a2efe62)
+
 6. Click `Run workflow` button
+
+![run-workflow](https://github.com/user-attachments/assets/68da1b62-9748-44b2-a18d-d195bccf33bc)
 
 7. Go to Actions tab again, you should see your workflow being executed, click on the workflow
 
